@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bedroom floor plan</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Floor plan">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#f1f1ee);--mut:light-dark(#555552,#b4b4ae);--pl:light-dark(#d8d8d4,#3b3b38);--pl2:light-dark(#ececea,#2a2a28);--line:light-dark(#111,#e8e8e4);--hi:#ffe600;--bad:#d3122a;--warn:light-dark(#b25a00,#ffb347);--nook:light-dark(#f3efe9,#24211f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.05;font-weight:500;margin:0 0 8px}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;font-weight:500;margin:0 0 12px}
+h3{font-size:19px;margin:0 0 6px;font-weight:700}
+p{margin:0 0 10px;max-width:70ch}
+.sub{color:var(--mut);max-width:70ch}
+.app{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:24px;align-items:start}
+@media(max-width:860px){.app{grid-template-columns:minmax(0,1fr)}}
+.planbox{background:var(--pl2);border:1px solid var(--line);padding:8px}
+svg#plan{width:100%;height:auto;display:block;touch-action:none;user-select:none;-webkit-user-select:none;max-height:82vh}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.side{display:grid;gap:16px}
+.tool{position:sticky;top:0;z-index:2;background:var(--bg);border:1px solid var(--line);border-bottom:0;padding:8px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.tool .tb{display:flex;flex-wrap:wrap;gap:6px}
+#tname{font-weight:700}
+button:disabled{opacity:.4;cursor:default}
+.card{border:1px solid var(--line);padding:14px;background:var(--bg)}
+.card h3{font-size:16px}
+label{display:block;font-size:14px;color:var(--mut)}
+input[type=number],input[type=text]{font:inherit;font-size:16px;width:100%;min-height:44px;padding:4px 8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+ul{margin:0;padding-left:18px}
+li{margin:2px 0}
+.issues li{color:var(--bad)}
+.issues li.soft{color:var(--warn)}
+.ok{color:var(--mut)}
+.stat{font-size:28px;font-weight:700;line-height:1.1}
+.small{font-size:14px;color:var(--mut)}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.opt{border-top:6px solid var(--pl);padding-top:12px}
+.opt.on{border-top-color:var(--hi)}
+.opt b{font-weight:700}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--pl)}
+th{font-weight:700}
+.est{color:var(--warn);font-weight:700}
+svg text{font-family:"Hanken Grotesk",system-ui,sans-serif}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<section class="band"><div class="wrap">
+<h1>Bedroom floor plan</h1>
+<p class="sub">Drag a piece to move it. To turn it, tap it, then use the Turn buttons right above the plan, or drag the round handle that appears beside it to any angle. Sizes were estimated from photos and can be off by 10 to 20%; you can fix any size in the panel. Tap + Outlet, then a wall, to mark an outlet; drag one along the wall to move it. The outlets start where you marked them. Your changes save in this browser, and Save layout keeps named versions you can switch between.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<div class="bar" id="presets" role="group" aria-label="Layouts"></div>
+<div class="bar" style="align-items:center"><label for="savename" class="small" style="margin:0">Save what's on the plan as</label><input type="text" id="savename" maxlength="40" placeholder="Layout name" style="flex:1 1 160px;min-width:0"><button id="savebtn">Save layout</button></div>
+<div class="bar" id="saved" role="group" aria-label="Your saved layouts"></div>
+<div class="app">
+  <div class="planwrap"><div class="tool" id="tool"><span id="tname">Tap a piece to move or turn it</span><span class="tb"><button id="rl15" disabled>↺ 15°</button><button id="r90" disabled>Turn 90°</button><button id="rr15" disabled>↻ 15°</button><button id="up" hidden>Stand on end</button><button id="addout">+ Outlet</button><button id="delout" hidden>Delete outlet</button></span></div>
+  <div class="planbox"><svg id="plan" role="img" aria-label="Top-down floor plan with draggable furniture"></svg></div><p class="small" id="outlist" style="margin:8px 0 0"></p></div>
+  <div class="side">
+    <div class="card" id="selcard">
+      <h3 id="selname">Nothing selected</h3>
+      <p class="small" id="selnote">Tap a piece of furniture on the plan.</p>
+      <div id="selctl" hidden>
+        <div class="g2">
+          <div><label for="selw">Width (in)</label><input type="number" id="selw" min="2" max="150" step="1"></div>
+          <div><label for="seld">Depth (in)</label><input type="number" id="seld" min="2" max="150" step="1"></div>
+        </div>
+        <div class="bar" style="margin:10px 0 0">
+          <button id="home">Back to photo spot</button> <button id="outbtn">Take out of the room</button>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Checks</h3>
+      <ul class="issues" id="issues"></ul>
+    </div>
+    <div class="card">
+      <h3>Open floor in the main room</h3>
+      <div class="stat" id="open">0 sq ft</div>
+      <p class="small" id="openof"></p>
+    </div>
+    <div class="card">
+      <div class="bar" style="margin:0">
+        <button id="undo">Undo</button>
+        <button id="reset">Reset all</button>
+        <button id="copy">Copy layout</button>
+      </div>
+      <p class="small" id="copynote" style="margin:8px 0 0">Copy layout gives a text list of positions you can paste back to Claude.</p>
+    </div>
+    <div class="card">
+      <h3>Room size (inches)</h3>
+      <div class="g2">
+        <div><label for="rw">Main room, east–west</label><input type="number" id="rw" min="60" max="300"></div>
+        <div><label for="rl">Main room, north–south</label><input type="number" id="rl" min="60" max="300"></div>
+        <div><label for="nw">Bed nook, width</label><input type="number" id="nw" min="40" max="200"></div>
+        <div><label for="nd">Bed nook, depth</label><input type="number" id="nd" min="40" max="200"></div>
+      </div>
+      <p class="small" style="margin:8px 0 0">One tape measurement of any wall makes everything else far more accurate.</p>
+    </div>
+  </div>
+</div>
+</div></section>
+
+<section class="band" style="background:var(--pl2)"><div class="wrap">
+<h2>Layouts to compare</h2>
+<p class="sub">Each one keeps everything you own except the hall stand, which you're moving out. A to F keep the bed in the nook; G, H and I move the bed into the main room and put the desk, recliner and nightstand in the nook. J to M are built around your four outlets: J and K keep the bed in the nook, and L and M put the bed and toshak side by side in the main room. N, O and P lay the toshak along the door side of the bed, so the bed's side works as a backrest. Q, R and S do the same with the drawer tower beside the bed and the nook set up as an office with the desk and recliner. Every one of J to S tucks the nightstand just inside the curtain. Checks flag the desk, bed or recliner when it sits more than 6 ft from an outlet, using the outlets on the plan. Tap a layout's button above to see it on the plan, then drag from there. The toshak is twin size, so it can't go across the nook; every layout except H uses it flat as a sofa. With the hall stand gone, the door opens all the way in every layout.</p>
+<div class="opts" id="optlist"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>How the sizes were estimated</h2>
+<p class="sub">Scaled from things with standard sizes in the photos: the entry door (about 32 in wide, 80 in tall), the queen bed (60 × 80 in), the twin toshak (38 × 75 in), the window AC unit, and pillow and outlet sizes. Main room: about 10 ft 8 in × 11 ft 6 in (it was 10 ft 6 in × 12 ft before the bed and toshak sizes were corrected). Bed nook: about 6 ft 2 in × 11 ft 4 in, with the bed about 18 in out from the back wall (it was 6 ft 4 in × 9 ft 6 in). Walking paths are comfortable at 30 to 36 in and workable at about 24 in.</p>
+<div class="tw"><table class="stack"><thead><tr><th>Piece</th><th>Size used</th><th>Confidence</th></tr></thead><tbody id="sizes"></tbody></table></div>
+<h3 style="margin-top:20px">Things the photos can't settle</h3>
+<ul>
+<li>You said the hall stand keeps the door from opening all the way and that you're moving it out, so it shows only on the As photographed plan, inside the door's swing. The tall chest of drawers sits right in the southeast corner, as you said.</li>
+<li>The window sill looks about 4 ft off the floor, which is why a desk fits under it in one layout. The metal shelf hutch on top of the desk would cover the window there.</li>
+<li>Only one wall outlet is clearly visible (south wall, left of the window as you face it). Others may sit behind furniture.</li>
+<li>You said the toshak is about single-bed size and too long to lie across the nook, so it is set to 38 × 75 in (a twin) and the nook to 6 ft 2 in wide, which is the queen bed plus the clothes rail. If you measure either, enter it and the plan follows.</li>
+</ul>
+</div></section>
+
+<script>
+{
+const IT=[
+ {id:'bed',n:'Queen bed',s:'Bed',w:60,d:80,e:0,z:'nook',note:'Queen size, 60 × 80 in. You said there is about a foot and a half between the head of the bed and the back wall.'},
+ {id:'rail',n:'Clothes rail (hanging zone)',s:'Rail',w:54,d:14,e:1,f:1,below:1,z:'nook',note:'Where the shirts hang. Furniture can go under it: drag a piece onto it and the piece sits on top.'},
+ {id:'drawers',n:'Plastic drawer tower',s:'Drawers',w:15,d:14,e:1,z:'nook',note:''},
+ {id:'nookbk',n:'Small 4-shelf bookcase',s:'Bookcase',w:24,d:11,e:1,z:'nook',note:''},
+ {id:'nookrug',n:'Nook rug',s:'',w:56,d:34,e:1,rug:1,z:'nook',note:''},
+ {id:'rug',n:'Main rug',s:'',w:60,d:84,e:1,rug:1,z:'main',note:'The big red rug. Rugs never count as blocking.'},
+ {id:'hall',n:'Mirrored hall stand / armoire',s:'Hall stand',w:30,d:16,e:1,z:'main',note:'Tall dark wood piece with coat hooks, next to the door.'},
+ {id:'glassbk',n:'Glass-front bookcase on cabinet',s:'Glass bookcase',w:32,d:15,e:1,z:'main',note:''},
+ {id:'recliner',n:'Leather recliner',s:'Recliner',w:36,d:36,e:1,recl:22,face:1,z:'main',note:'The dashed box in front is the footrest when reclined. The thick line marks the front.'},
+ {id:'cushion',n:'Toshak (twin size)',s:'Toshak',w:38,d:75,th:8,e:0,low:1,z:'main',note:'Twin size, 38 × 75 in. Use Stand on end to see it stored upright.'},
+ {id:'spindle',n:'Spindle side table',s:'Side table',w:24,d:13,e:1,z:'main',note:'Small half-moon style table.'},
+ {id:'chest',n:'Tall 5-drawer chest',s:'Chest',w:38,d:19,e:0,z:'main',note:''},
+ {id:'night',n:'3-drawer nightstand',s:'Nightstand',w:19,d:16,e:0,z:'main',note:'Holds the toiletry caddy now.'},
+ {id:'desk',n:'Writing desk',s:'Desk',w:42,d:20,e:0,z:'main',face:1,note:'The thick line marks the side you sit at.'},
+ {id:'hutch',n:'Metal shelf hutch',s:'Hutch',w:36,d:11,e:1,f:1,z:'main',note:'Black metal shelf that sits on the desk, about 30 in tall.'},
+ {id:'chair',n:'Spindle wooden chair',s:'Chair',w:18,d:18,e:0,face:1,under:['desk'],z:'main',note:''},
+ {id:'mirror',n:'Gold floor mirror (leaning)',s:'Mirror',w:22,d:4,e:1,z:'main',note:'Full-length mirror leaning on the wall.'},
+];
+const BY=Object.fromEntries(IT.map(i=>[i.id,i]));
+const ROOM0={W:128,L:138,NW:74,ND:136};
+// [cx,cy,rot,upright]; rot in degrees clockwise; at 0 the front faces south (down the plan)
+const CUR={bed:[84,-78,0],rail:[121,-100,90],pouf:[121,-127,0],drawers:[121,-52.5,90],nookbk:[122.5,-26,90],amp:[107,-28,0],purifier:[111,-7,0],nookrug:[88,-19,0],
+ rug:[67,64,0],hall:[8,40,270],strat:[8,62,270],glassbk:[7.5,85,270],recliner:[18,120,270],cushion:[55,87,0],spindle:[83,131.5,180],acoustic:[102,129,0],
+ chest:[118.5,119,90],night:[120,90.5,90],desk:[118,60,90],hutch:[122.5,60,90],chair:[97,60,270],mirror:[126,18,90],ibanez:[113,9,0]};
+const UP={cushion:[58,-19,90,1]};
+const DC={hall:[8,48,270,0,1],strat:[8,42,270],glassbk:[7.5,82,270]};
+const L=(base,o)=>Object.assign({},base,o);
+const A=L(CUR,{...DC,glassbk:[7.5,48,270],cushion:[37.5,119,90],recliner:[18,82,270],spindle:[87,131.5,180],acoustic:[102,116,0]});
+const B=L(CUR,{...DC,desk:[56.5,128,180],hutch:[5.5,50,270],chair:[56.5,107,0],recliner:[18,120,180],spindle:[89.5,131.5,180],glassbk:[7.5,84,270],mirror:[48,2,0],cushion:[109,43.5,0]});
+const C=L(A,{desk:[94,51,270],chair:[115,51,90],hutch:[89.5,51,270]});
+const D=L(CUR,{...DC});
+const E=L(CUR,{...DC,recliner:[56,120,180],spindle:[86,131.5,180],cushion:[19,70.5,0],glassbk:[16,130.5,180]});
+const F=L(CUR,{...DC,desk:[21,128,180],hutch:[21,132.5,180],chair:[24,124,0],recliner:[110,60,90],cushion:[19,69.5,0],glassbk:[61.5,-20,270]});
+const N1={recliner:[72,-30,270],desk:[64,-110,270],hutch:[59.5,-110,270],chair:[83,-110,90],night:[120,-9.5,90],drawers:[121,-120,90],nookbk:[122.5,-60,90],nookrug:[91,-60,0],cushion:[124,59,90,1]};
+const N2={recliner:[72,-40,270],desk:[91,-126,0],hutch:[91,-130.5,0],chair:[91,-105,180],night:[120,-9.5,90],drawers:[121,-120,90],nookbk:[122.5,-60,90],nookrug:[91,-80,0]};
+const G=L(CUR,{...DC,...N1,bed:[30,80,0],glassbk:[16,130.5,180],spindle:[57,131.5,180],mirror:[48,2,0],cushion:[109,43,0]});
+const H=L(CUR,{...DC,...N2,bed:[88,68,90],glassbk:[7.5,60,270],spindle:[57,131.5,180],cushion:[4,115,90,1]});
+const I=L(CUR,{...DC,...N1,bed:[40,108,90],glassbk:[7.5,60,270],spindle:[94.5,120,90],mirror:[48,2,0],cushion:[109,41,0]});
+const NK={night:[120,-9.5,90],nookbk:[122.5,-32,90]};
+const J=L(CUR,{...DC,...NK,desk:[118,31,90],hutch:[122.5,31,90],chair:[97,31,270],mirror:[126,76,90],cushion:[37.5,119,90],recliner:[18,82,270],glassbk:[7.5,48,270],spindle:[87,131.5,180]});
+const K=L(CUR,{...DC,...NK,desk:[10,110,270],hutch:[5.5,110,270],chair:[31,110,90],recliner:[90,120,180],spindle:[57,131.5,180],cushion:[109,42,0],glassbk:[7.5,52,270],mirror:[48,2,0]});
+const NR={...NK,recliner:[72,-50,270]};
+const LL=L(CUR,{...DC,...NR,bed:[40,70,270],cushion:[37.5,119,90],desk:[118,31,90],hutch:[122.5,31,90],chair:[97,31,270],spindle:[88,131.5,180],mirror:[126,76,90],glassbk:[70,-128.5,0]});
+const M=L(CUR,{...DC,...NR,bed:[88,54,90],cushion:[90.5,103,90],chest:[9.5,52,270],desk:[10,102.5,270],hutch:[5.5,102.5,270],chair:[31,102.5,90],glassbk:[100,130.5,180],spindle:[57,131.5,180],mirror:[48,2,0]});
+const NN={...NR,glassbk:[70,-128.5,0],chest:[118.5,-100,90]};
+const N=L(CUR,{...DC,...NN,bed:[88,108,90],cushion:[90.5,59,90],desk:[10,102.5,270],hutch:[5.5,102.5,270],chair:[31,102.5,90],spindle:[41,59,90],mirror:[2,55,270]});
+const O=L(CUR,{...DC,...NR,glassbk:[70,-128.5,0],bed:[40,108,270],cushion:[37.5,59,90],desk:[118,31,90],hutch:[122.5,31,90],chair:[97,31,270],spindle:[92,131.5,180],mirror:[126,76,90]});
+const P=L(CUR,{...DC,...NN,bed:[98,98,180],cushion:[49,100.5,0],desk:[118,31,90],hutch:[122.5,31,90],chair:[97,31,270],spindle:[6.5,110,270],mirror:[48,2,0]});
+const OF={desk:[118,-40,90],hutch:[122.5,-40,90],chair:[97,-40,270],recliner:[72,-80,270],nookbk:[122.5,-75,90],nookrug:[88,-60,0],night:[120,-9.5,90]};
+const Q=L(CUR,{...DC,...OF,bed:[74,108,90],cushion:[76.5,59,90],drawers:[121,85.5,90],chest:[9.5,52,270],glassbk:[7.5,95,270],spindle:[17,131.5,180],mirror:[126,59,90]});
+const R=L(CUR,{...DC,...OF,bed:[54,108,270],cushion:[51.5,59,90],drawers:[7,85.5,270],spindle:[101.5,126,90],glassbk:[120.5,76,90],mirror:[126,30,90]});
+const SS=L(CUR,{...DC,...OF,bed:[98,83,180],cushion:[49,85.5,0],drawers:[120.5,131,0],spindle:[49,131.5,180],mirror:[2,90,270],chest:[73,-126.5,0],glassbk:[110,-128.5,0]});
+const PRE=[
+ {k:'cur',n:'As photographed',p:CUR},
+ {k:'a',n:'A: Daybed under the window',p:A,t:'The toshak goes along the window wall from the west corner, like a daybed. The recliner stays on the west wall just north of it, the glass bookcase moves into the hall stand\'s old spot by the door, and the side table shifts east to clear the toshak\'s end.',g:'The toshak gets the window light, and the recliner and daybed make one sitting corner.',c:'The glass bookcase sits right beside the door, and the recliner\'s footrest takes the middle of the west side.'},
+ {k:'b',n:'B: Desk at the window',p:B,t:'The desk goes under the window facing out, and the recliner turns to face north from the southwest corner. The toshak lies flat as a sofa along the east wall where the desk was. The hutch comes off the desk and stands by the door, and the leaning mirror moves to the short wall between the door and the curtain.',g:'Daylight on the desk, and the sofa faces into the open middle of the room.',c:'Reclining all the way hits the glass bookcase, your back is to the door at the desk, and the sofa\'s end sits right beside the nook curtain.'},
+ {k:'c',n:'C: Daybed + desk facing the room',p:C,t:'Layout A, plus the desk comes off the east wall and turns so you sit with the wall behind you, facing the door.',g:'You see the door from the desk and the toshak stays out as a daybed.',c:'About 2 ft behind the desk for the chair, and two big pieces stand out in the floor.'},
+ {k:'d',n:'D: Same room, hall stand gone',p:D,t:'Only the hall stand leaves. The toshak stays flat in the middle of the floor as a sofa, where it is now.',g:'The fewest moves, and the door opens fully.',c:'The sofa sits loose in the middle of the floor, and the recliner\'s footrest reaches over its end.'},
+ {k:'e',n:'E: Sofa on the west wall',p:E,t:'The toshak lies flat as a sofa along the west wall, starting just past the door\'s swing. The recliner moves under the window facing north, and the glass bookcase goes into the corner by the window.',g:'The sofa and the recliner both face into the room, and the east side stays as it is.',c:'The recliner sits right under the AC, which blows over the top of it.'},
+ {k:'f',n:'F: Desk and recliner swap',p:F,t:'The desk moves to the southwest corner next to the window with the chair tucked under it, and the recliner takes the desk\'s spot facing into the room. The toshak lies flat as a sofa along the west wall, and the glass bookcase moves into the nook at the foot of the bed.',g:'Side light on the desk, and the sofa and recliner face each other across the room.',c:'The glass bookcase has to go into the nook, and the desk covers the window\'s west edge.'},
+ {k:'g',n:'G: Bed on the west wall',p:G,t:'The bed goes in the main room with its long side on the west wall, head toward the door. The toshak lies flat as a sofa on the east wall facing it, the leaning mirror moves to the short wall by the door, and the glass bookcase goes in the corner by the window. In the nook: recliner on the left wall just inside, desk at the back on the left wall, nightstand just inside the curtain on the right.',g:'About 2 ft 6 in of walkway runs between the bed and the sofa straight to the nook.',c:'The walkway between bed and sofa is the only open floor, and the desk at the back of the nook gets no daylight.'},
+ {k:'h',n:'H: Bed on the east wall',p:H,t:'The bed goes in the main room with its head on the east wall, between the mirror and the chest, so the chest sits beside the head. In the nook: desk against the back wall, recliner on the left wall near the curtain, nightstand just inside the curtain on the right. The toshak can\'t lie flat here: the bed takes 80 in of the room\'s width, leaving only about 10 in beside a sofa, so it stands on end in the southwest corner.',g:'The chest doubles as a bedside table, and the whole west side of the main room stays open.',c:'No room for the toshak as a sofa, and the desk faces a blank wall at the very back of the nook.'},
+ {k:'i',n:'I: Bed under the window',p:I,t:'The bed goes along the window wall in the main room from the west corner, with the side table at its head. The toshak lies flat as a sofa on the east wall, and the leaning mirror moves to the short wall by the door. The nook is set up as in G.',g:'The sofa faces a big open middle, about 7 ft 6 in by 6 ft 6 in.',c:'The AC sits right above the bed and blows onto it, and you have to reach across the bed to open the window.'},
+ {k:'j',n:'J: Desk at the curtain outlet',p:J,t:'Bed stays in the nook. The desk moves up the east wall onto the outlet just outside the curtain, and the leaning mirror takes the desk\'s old spot. The toshak lies flat under the window with the side table at its end on the window-wall outlet, and the recliner sits on the west wall right above the west outlet. The nightstand is tucked just inside the curtain on the right, within reach of the curtain outlet for a lamp.',g:'Every piece that needs power sits on an outlet, and no cord crosses the middle of the room.',c:'The AC blows onto the sofa, and the desk chair sits near the path into the nook.'},
+ {k:'k',n:'K: Desk at the west outlet',p:K,t:'Bed stays in the nook. The desk goes on the west wall over the west outlet, facing into the room. The recliner backs onto the window wall on that outlet, next to the chest, and faces the nook. The toshak lies flat along the east wall as a sofa, with the curtain outlet behind it. The nightstand is tucked just inside the curtain on the right.',g:'Desk, recliner and sofa each get their own outlet, and the middle of the room stays open.',c:'The sofa narrows the way into the nook to about 2 ft 6 in, and the footrest, fully out, ends right at the sofa\'s end.'},
+ {k:'l',n:'L: Bed and sofa side by side, west wall',p:LL,t:'Bed and toshak sit side by side with their heads on the west wall, the toshak under the window and the bed right beside it, so they read as one big lounge. The west outlet is at their heads. The desk sits on the curtain outlet on the east wall. In the nook: the recliner on the left wall, the glass bookcase on the back wall, and the nightstand tucked just inside the curtain on the right.',g:'One big bed-and-sofa block with power at its head, and the nook becomes a reading corner and closet.',c:'The AC blows onto the sofa end, you reach the window over the toshak, and the recliner is in the nook, about 5 ft from the nearest outlet.'},
+ {k:'m',n:'M: Bed and sofa side by side, east wall',p:M,t:'Bed and toshak sit side by side with their heads on the east wall, bed on the north side and toshak below it, with the curtain outlet at the bed\'s head and the chest outlet behind the toshak. The chest moves to the west wall, and the desk sits on the west outlet. The glass bookcase and side table line the window wall. In the nook: the recliner on the left wall and the nightstand tucked just inside the curtain on the right.',g:'Power at both heads, and the window stays clear of the bed.',c:'The walk from the door to the nook is only about 2 ft wide along the north wall, and the chest leaves its corner.'},
+ {k:'n',n:'N: Bed as backrest, heads east',p:N,t:'Bed and toshak sit side by side with their heads on the east wall, the toshak on the door side so you sit on it facing the room and lean back against the bed. The bed takes the window side with its head on the chest outlet, and the curtain outlet sits at the toshak\'s head. The desk sits on the west outlet, the side table at the toshak\'s west end, and the mirror leans on the west wall. In the nook: the recliner on the left wall, the chest under the clothes rail, the glass bookcase on the back wall, and the nightstand tucked just inside the curtain on the right.',g:'About 3 ft 4 in of open floor in front of the toshak, and power at both heads.',c:'The chest and glass bookcase move into the nook, and the AC blows onto the foot of the bed.'},
+ {k:'o',n:'O: Bed as backrest, heads west',p:O,t:'Bed and toshak sit side by side with their heads on the west wall, the bed under the window on the west outlet and the toshak on the door side, so you sit on it facing the door and lean back against the bed. The desk sits on the curtain outlet, the chest stays in its corner, and the side table sits at the foot of the bed on the window-wall outlet. In the nook: the recliner on the left wall, the glass bookcase on the back wall, and the nightstand tucked just inside the curtain on the right.',g:'The chest keeps its corner and the east half of the room stays open.',c:'The AC blows onto the bed, you reach the window over it, and the toshak faces straight into the door\'s swing.'},
+ {k:'p',n:'P: Bed as backrest, bed on the east wall',p:P,t:'The bed runs along the east wall with its head at the window wall, and the toshak lies along its west side, the side toward the door, so you sit facing the west half of the room and lean back against the bed. The bed\'s head is on the window-wall outlet and its side is on the chest outlet. The desk sits on the curtain outlet and the side table on the west outlet. In the nook: the recliner on the left wall, the chest under the clothes rail, the glass bookcase on the back wall, and the nightstand tucked just inside the curtain on the right.',g:'The toshak faces the widest open floor, and the path to the nook stays wide.',c:'The AC blows onto the head ends of both, and the chest and glass bookcase move into the nook.'},
+ {k:'q',n:'Q: Nook office, heads east',p:Q,t:'The nook becomes an office: desk on the right wall just inside the curtain, recliner on the left wall facing it, the small bookcase under the clothes rail, and the nightstand tucked just inside the curtain on the right. In the main room the bed and toshak sit side by side with their heads toward the east wall, the toshak on the door side so the bed is its backrest, and the drawer tower stands at the bed\'s head on the chest outlet. The chest and glass bookcase line the west wall, with the side table in the corner by the window.',g:'The desk is about 3 ft from the curtain outlet, and the toshak faces about 3 ft 4 in of open floor.',c:'The chest leaves its corner, the AC blows onto the bed, and the recliner is about 8 ft from the nearest outlet.'},
+ {k:'r',n:'R: Nook office, heads west',p:R,t:'The nook is the same office as in Q. In the main room the bed sits under the window with its head toward the west wall and the toshak on its door side, and the drawer tower stands at the bed\'s head on the west outlet. The chest keeps its corner with the side table beside it, and the glass bookcase and mirror go on the east wall.',g:'The chest keeps its corner, and the east side of the room stays open.',c:'The AC blows onto the bed, you reach the window over it, and the toshak faces into the door\'s swing. The recliner is about 8 ft from the nearest outlet.'},
+ {k:'s',n:'S: Nook office, bed on the east wall',p:SS,t:'The nook is the same office as in Q, with the chest and glass bookcase added along its back wall. In the main room the bed runs along the east wall with its head at the window wall, the toshak lies along its west side as the backrest seat, the drawer tower stands at the bed\'s head and the side table at the toshak\'s head.',g:'The toshak faces the widest open floor, and the path to the nook stays wide.',c:'The nook gets crowded with the chest and bookcase in it, the AC blows onto the heads of the bed and toshak, and the recliner is about 8 ft from the nearest outlet.'}
+];
+const KEY='roomplan';const VER=4;
+const OUT0=[{x:ROOM0.W,y:20},{x:0,y:110},{x:80,y:ROOM0.L},{x:ROOM0.W,y:106}];
+const outs0=()=>OUT0.map(o=>({...o}));
+let S=load()||fresh('cur');let hist=[];let sel=null;let drag=null;let selOut=null;let addOut=false;
+function fresh(k){const o={v:VER,room:{...ROOM0},pre:k,it:{},outlets:outs0()};setPos(o,k);return o}
+function setPos(o,k){const p=PRE.find(x=>x.k===k).p;for(const i of IT){const[x,y,r,u,out]=p[i.id];const cur=o.it[i.id]||{w:i.w,d:i.d};o.it[i.id]={...cur,x,y,r,u:!!u,out:!!out}}}
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.it&&s.room&&s.v===VER){for(const i of IT)if(!s.it[i.id]){const[x,y,r]=CUR[i.id];s.it[i.id]={x,y,r,u:false,w:i.w,d:i.d}}if(!Array.isArray(s.outlets))s.outlets=outs0();return s}}catch(e){}return null}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function push(){hist.push(JSON.stringify(S));if(hist.length>80)hist.shift()}
+const svg=document.getElementById('plan');const NS='http://www.w3.org/2000/svg';
+const rad=a=>a*Math.PI/180;
+function dims(id){const s=S.it[id];const i=BY[id];return{w:s.w,d:s.u&&i.th?i.th:s.d}}
+function poly(id,ext){const s=S.it[id];const{w,d}=dims(id);const c=Math.cos(rad(s.r)),n=Math.sin(rad(s.r));
+ const loc=ext?[[-w/2,d/2],[w/2,d/2],[w/2,d/2+ext],[-w/2,d/2+ext]]:[[-w/2,-d/2],[w/2,-d/2],[w/2,d/2],[-w/2,d/2]];
+ return loc.map(([x,y])=>[s.x+x*c-y*n,s.y+x*n+y*c])}
+function sat(P,Q){for(const R of[P,Q])for(let i=0;i<R.length;i++){const[a,b]=R[i],[c,d]=R[(i+1)%R.length];const ax=-(d-b),ay=c-a;const pr=X=>X.map(([x,y])=>x*ax+y*ay);const p=pr(P),q=pr(Q);const len=Math.hypot(ax,ay);
+ if(Math.min(Math.max(...p),Math.max(...q))-Math.max(Math.min(...p),Math.min(...q))<0.6*len)return false}return true}
+function inPoly(P,x,y){let s=0;for(let i=0;i<P.length;i++){const[a,b]=P[i],[c,d]=P[(i+1)%P.length];const cr=(c-a)*(y-b)-(d-b)*(x-a);if(cr>0)s|=1;else if(cr<0)s|=2;if(s===3)return false}return true}
+function edgePts(P,step){const o=[];for(let i=0;i<P.length;i++){const[a,b]=P[i],[c,d]=P[(i+1)%P.length];const n=Math.max(1,Math.ceil(Math.hypot(c-a,d-b)/step));for(let k=0;k<n;k++)o.push([a+(c-a)*k/n,b+(d-b)*k/n])}return o}
+function walls(G){return[[G.hx+G.dr,0,G.o1,0,0,1],[0,0,G.hx,0,0,1],[G.o2,0,G.W,0,0,1],[0,0,0,G.L,1,0],[0,G.L,G.W,G.L,0,-1],[G.W,-G.ND,G.W,G.L,-1,0],[G.nx,-G.ND,G.nx,0,1,0],[G.nx,-G.ND,G.W,-G.ND,0,1]]}
+function onWall(x,y){const G=geo();let b=null;for(const[a,c,e,f,nx,ny]of walls(G)){const dx=e-a,dy=f-c,L2=dx*dx+dy*dy;let t=L2?((x-a)*dx+(y-c)*dy)/L2:0;t=Math.max(0,Math.min(1,t));const px=a+dx*t,py=c+dy*t,d=Math.hypot(x-px,y-py);if(!b||d<b.d)b={x:Math.round(px*2)/2,y:Math.round(py*2)/2,d,nx,ny}}return b}
+function geo(){const R=S.room;const nx=R.W-R.NW;return{W:R.W,L:R.L,nx,ND:R.ND,o1:nx+6,o2:R.W-8,hx:4,dr:32,w1:40,w2:74,out:78}}
+function inside(P,G){return edgePts(P,3).every(([x,y])=>(x>=-0.5&&x<=G.W+0.5&&y>=-0.5&&y<=G.L+0.5)||(x>=G.nx-0.5&&x<=G.W+0.5&&y>=-G.ND-0.5&&y<=0.5))}
+function inDoor(P,G){return edgePts(P,2).some(([x,y])=>x>G.hx&&y>0&&Math.hypot(x-G.hx,y)<G.dr-0.5)}
+const here=i=>!S.it[i.id].out;
+function issues(){const G=geo();const out=[];const bad=new Set();const solid=IT.filter(i=>!i.rug&&!i.f&&here(i));const PP=Object.fromEntries(IT.map(i=>[i.id,poly(i.id)]));
+ for(let a=0;a<solid.length;a++)for(let b=a+1;b<solid.length;b++){const X=solid[a],Y=solid[b];
+  if((X.under||[]).includes(Y.id)||(Y.under||[]).includes(X.id))continue;
+  if(sat(PP[X.id],PP[Y.id])){out.push({t:X.n+' overlaps the '+Y.n.toLowerCase()+'.'});bad.add(X.id);bad.add(Y.id)}}
+ for(const i of IT){if(i.rug||!here(i))continue;if(!inside(PP[i.id],G)){out.push({t:i.n+' runs through a wall.'});bad.add(i.id)}
+  if(!i.f&&inDoor(PP[i.id],G)){out.push({t:i.n+' is in the door\'s swing.'});bad.add(i.id)}}
+ const z=poly('recliner',BY.recliner.recl);if(here(BY.recliner))for(const i of solid){if(i.id==='recliner')continue;if(sat(z,PP[i.id]))out.push({t:i.low?'The recliner footrest reaches over the toshak.':'Reclining all the way is blocked by the '+i.n.toLowerCase()+'.',soft:1})}
+ {const b=poly('recliner').slice(0,2);const G2=geo();const near=(f)=>b.every(f);if(here(BY.recliner)&&!(near(([x])=>x<=3)||near(([x])=>x>=G2.W-3)||near(([,y])=>y>=G2.L-3)||near(([x,y])=>Math.abs(y)<=3&&(x<=G2.o1||x>=G2.o2))||near(([x,y])=>y<0&&Math.abs(x-G2.nx)<=3)||near(([,y])=>y<=-G2.ND+3)))out.push({t:'The recliner isn\'t backed against a wall.',soft:1})}
+ {const os=(S.outlets||[]).map(o=>{const w=onWall(o.x,o.y);return[w.x,w.y]});const dseg=(px,py,a,b,c,d)=>{const dx=c-a,dy=d-b,L2=dx*dx+dy*dy;let t=L2?((px-a)*dx+(py-b)*dy)/L2:0;t=Math.max(0,Math.min(1,t));return Math.hypot(px-a-dx*t,py-b-dy*t)};
+  for(const id of['desk','bed','recliner']){if(!here(BY[id])||!os.length)continue;const P=PP[id];let m=1e9;for(const[ox,oy]of os){if(inPoly(P,ox,oy)){m=0;break}for(let k=0;k<P.length;k++){const[a,b]=P[k],[c,d]=P[(k+1)%P.length];m=Math.min(m,dseg(ox,oy,a,b,c,d))}}
+   if(m>72)out.push({t:`The ${BY[id].n.toLowerCase()} is about ${Math.round(m/12)} ft from the nearest outlet.`,soft:1})}}
+ let gap=0;for(let x=G.o1;x<G.o2;x++){let free=true;for(const i of solid){if(i.low&&!S.it[i.id].u)continue;const P=PP[i.id];for(let y=-10;y<=12;y+=2)if(inPoly(P,x+0.5,y)){free=false;break}if(!free)break}if(free)gap++}
+ if(gap<24)out.push({t:'Less than 2 ft of clear width through the nook opening.',soft:1});
+ return{out,bad}}
+function openArea(){const G=geo();const P=IT.filter(i=>!i.rug&&!i.f&&here(i)).map(i=>poly(i.id));let n=0,t=0;
+ for(let x=1;x<G.W;x+=2)for(let y=1;y<G.L;y+=2){t++;if(!P.some(p=>inPoly(p,x,y)))n++}return{open:n*4/144,tot:t*4/144}}
+function el(n,a,p){const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function txt(p,x,y,s,size,wt,fill){const t=el('text',{x,y,'text-anchor':'middle','dominant-baseline':'middle','font-size':size,fill:fill||'var(--ink)'},p);t.textContent=s;if(wt)t.setAttribute('font-weight',wt);return t}
+const nrm=a=>((a%360)+360)%360;
+function draw(){const G=geo();const pad=16;svg.setAttribute('viewBox',[-pad,-G.ND-pad,G.W+pad*2,G.ND+G.L+pad*2].join(' '));svg.innerHTML='';
+ const ln='var(--line)';
+ el('rect',{x:0,y:0,width:G.W,height:G.L,fill:'var(--bg)'},svg);
+ el('rect',{x:G.nx,y:-G.ND,width:G.W-G.nx,height:G.ND,fill:'var(--nook)'},svg);
+ const g=el('g',{stroke:'var(--pl)','stroke-width':0.35},svg);
+ for(let x=12;x<G.W;x+=12){el('line',{x1:x,y1:0,x2:x,y2:G.L},g);if(x>G.nx)el('line',{x1:x,y1:-G.ND,x2:x,y2:0},g)}
+ for(let y=12;y<G.L;y+=12)el('line',{x1:0,y1:y,x2:G.W,y2:y},g);
+ for(let y=-12;y>-G.ND;y-=12)el('line',{x1:G.nx,y1:y,x2:G.W,y2:y},g);
+ if(sel&&S.it[sel].out)sel=null;
+ const its=[...IT].filter(here).sort((a,b)=>(b.rug?1:0)-(a.rug?1:0)||(b.below?1:0)-(a.below?1:0)||(a.f?1:0)-(b.f?1:0)||(sel===a.id?1:0)-(sel===b.id?1:0));
+ const{bad}=issues();
+ for(const i of its){const s=S.it[i.id];const{w,d}=dims(i.id);const isSel=sel===i.id;
+  const gg=el('g',{'data-id':i.id,transform:`translate(${s.x} ${s.y}) rotate(${s.r})`,style:'cursor:grab'},svg);
+  const thin=i.rug||i.f;const fill=isSel?'var(--hi)':thin?'none':i.low?'var(--pl2)':'var(--pl)';
+  const stroke=bad.has(i.id)?'var(--bad)':'var(--line)';const sw=bad.has(i.id)?1.4:thin?0.5:0.6;
+  if(i.round)el('ellipse',{cx:0,cy:0,rx:w/2,ry:d/2,fill,stroke,'stroke-width':sw},gg);
+  else el('rect',{x:-w/2,y:-d/2,width:w,height:d,fill,'fill-opacity':isSel&&i.rug?0.3:1,stroke,'stroke-width':sw,'stroke-dasharray':i.rug?'2 2':i.f?'1.2 1.2':'none'},gg);
+  if(thin)el('rect',{x:-w/2,y:-d/2,width:w,height:d,fill:'none',stroke:'transparent','stroke-width':4},gg);
+  if(i.id==='bed')el('rect',{x:-w/2+3,y:-d/2+3,width:w-6,height:9,fill:'none',stroke,'stroke-width':0.4},gg);
+  if(i.face)el('line',{x1:-Math.min(6,w/2-2),y1:d/2,x2:Math.min(6,w/2-2),y2:d/2,stroke:'var(--ink)','stroke-width':1.8},gg);
+  if(i.recl)el('rect',{x:-w/2,y:d/2,width:w,height:i.recl,fill:'none',stroke:'var(--mut)','stroke-dasharray':'1.5 1.5','stroke-width':0.4,'pointer-events':'none'},gg);
+  const onDesk=here(BY.hutch)&&here(BY.desk)&&sat(poly('hutch'),poly('desk'));
+  const lab=i.s+(s.u&&i.th?' (on end)':'')+(i.id==='desk'&&onDesk?' + hutch':'');
+  if(i.s&&!(i.id==='hutch'&&onDesk)){const alongW=w>=d*0.72||w>=24;const base=alongW?s.r:s.r-90;let ang=nrm(base);if(ang>90&&ang<=270)ang-=180;const ln_=alongW?w:d,sh=alongW?d:w;
+   const fs=Math.max(2.3,Math.min(4.2,sh/2.6,ln_/(lab.length*0.6)));
+   const lg=el('g',{'pointer-events':'none',transform:`translate(${s.x} ${s.y}) rotate(${ang})`},svg);
+   if(sh>=fs*2.2){txt(lg,0,-fs*0.55,lab,fs,'700');txt(lg,0,fs*0.6,Math.round(s.w)+'×'+Math.round(s.d),fs*0.8)}else txt(lg,0,0,lab,fs,'700')}
+ }
+ if(sel){const s=S.it[sel];const{d}=dims(sel);const hd=d/2+9;const c=Math.cos(rad(s.r)),n=Math.sin(rad(s.r));const hx=s.x+hd*n,hy=s.y-hd*c;
+  const h=el('g',{'data-h':'1',style:'cursor:grab'},svg);
+  el('line',{x1:s.x,y1:s.y,x2:hx,y2:hy,stroke:'var(--ink)','stroke-width':0.5,'stroke-dasharray':'1 1','pointer-events':'none'},h);
+  el('circle',{cx:hx,cy:hy,r:6.5,fill:'var(--hi)',stroke:'var(--ink)','stroke-width':0.8},h);
+  el('path',{d:`M${hx-3} ${hy+1.2} A3.2 3.2 0 1 1 ${hx+1.4} ${hy+2.9}`,fill:'none',stroke:'#111','stroke-width':0.9,'pointer-events':'none'},h);
+  el('path',{d:`M${hx-4.6} ${hy-0.2} L${hx-3} ${hy+1.6} L${hx-1.2} ${hy+0.2}`,fill:'none',stroke:'#111','stroke-width':0.9,'pointer-events':'none'},h)}
+ const w_=el('g',{stroke:ln,'stroke-width':2.2,fill:'none','stroke-linecap':'square'},svg);
+ el('polyline',{points:`${G.hx},0 0,0 0,${G.L} ${G.W},${G.L} ${G.W},${-G.ND} ${G.nx},${-G.ND} ${G.nx},0 ${G.o1},0`},w_);
+ el('line',{x1:G.hx+G.dr,y1:0,x2:G.nx,y2:0},w_);el('line',{x1:G.o2,y1:0,x2:G.W,y2:0},w_);
+ el('line',{x1:G.hx,y1:0,x2:G.hx,y2:G.dr,stroke:ln,'stroke-width':0.8},svg);
+ el('path',{d:`M${G.hx+G.dr},0 A${G.dr},${G.dr} 0 0 1 ${G.hx},${G.dr}`,fill:'none',stroke:'var(--mut)','stroke-width':0.5,'stroke-dasharray':'1.5 1.5'},svg);
+ txt(svg,G.hx+G.dr/2,-6,'Entry door',3.6,'700');
+ el('line',{x1:G.o1,y1:0,x2:G.o2,y2:0,stroke:'#7a3b2a','stroke-width':1.2,'stroke-dasharray':'3 1.5'},svg);
+ txt(svg,(G.nx+G.W)/2,-G.ND-6,'Bed nook',4,'700');
+ {const b=S.it.bed;const{d}=dims('bed');const top=b.y-d/2,gap=top+G.ND;if(nrm(b.r)%180===0&&gap>=3){const gx=b.x;el('line',{x1:gx,y1:-G.ND,x2:gx,y2:top,stroke:'var(--ink)','stroke-width':0.5,'marker-start':'none'},svg);el('line',{x1:gx-3,y1:-G.ND,x2:gx+3,y2:-G.ND,stroke:'var(--ink)','stroke-width':0.5},svg);el('line',{x1:gx-3,y1:top,x2:gx+3,y2:top,stroke:'var(--ink)','stroke-width':0.5},svg);txt(svg,gx+12,-G.ND+gap/2,Math.round(gap)+' in gap',3.2,'700')}}
+ txt(svg,(G.o1+G.o2)/2,4.2,'curtain',3,null,'var(--mut)');
+ el('rect',{x:G.w1,y:G.L-1.2,width:G.w2-G.w1,height:2.4,fill:'var(--bg)',stroke:ln,'stroke-width':0.5},svg);
+ const acx=(G.w1+G.w2)/2;el('rect',{x:acx-11,y:G.L-5,width:22,height:5,fill:'var(--pl2)',stroke:ln,'stroke-width':0.5,'pointer-events':'none'},svg);
+ txt(svg,acx,G.L+7,'Window + AC',3.6,'700');
+ (S.outlets||[]).forEach((o,k)=>{const w=onWall(o.x,o.y);const ox=w.x+w.nx*2,oy=w.y+w.ny*2;const on=selOut===k;
+  const g=el('g',{'data-o':k,style:'cursor:grab'},svg);
+  el('circle',{cx:ox,cy:oy,r:7,fill:'transparent'},g);
+  if(on)el('circle',{cx:ox,cy:oy,r:4.6,fill:'none',stroke:'var(--ink)','stroke-width':0.6},g);
+  el('rect',{x:ox-2.4,y:oy-2.4,width:4.8,height:4.8,rx:0.8,fill:o.g?'var(--bg)':'var(--hi)',stroke:'var(--ink)','stroke-width':0.6,'stroke-dasharray':o.g?'1 0.8':'none'},g);
+  el('line',{x1:ox-0.9,y1:oy-1.2,x2:ox-0.9,y2:oy+1.2,stroke:'var(--ink)','stroke-width':0.45,'pointer-events':'none'},g);el('line',{x1:ox+0.9,y1:oy-1.2,x2:ox+0.9,y2:oy+1.2,stroke:'var(--ink)','stroke-width':0.45,'pointer-events':'none'},g);
+  if(o.g)txt(g,ox+w.nx*5.2+(w.nx?0:4.2),oy+w.ny*5.2+(w.ny?0:-0.1),'?',3.4,'700','var(--mut)').setAttribute('pointer-events','none')});
+ if(addOut)txt(svg,G.W/2,G.L/2,'Tap a wall to place the outlet',4,'700','var(--ink)').setAttribute('pointer-events','none');
+ txt(svg,-8,G.L/2-24,'W',3.6,'700');txt(svg,G.W+8,G.L/2,'E',3.6,'700');txt(svg,-8,-8,'N ↑',3.6,'700');
+ el('line',{x1:2,y1:G.L+10,x2:14,y2:G.L+10,stroke:ln,'stroke-width':0.8},svg);txt(svg,8,G.L+13.5,'1 ft',3);
+ const fmt=v=>{const f=Math.floor(v/12),i=Math.round(v-f*12);return i?`${f} ft ${i} in`:`${f} ft`};
+ const a=txt(svg,-11,G.L/2+14,fmt(G.L),3.2,null,'var(--mut)');a.setAttribute('transform',`rotate(-90 -11 ${G.L/2+14})`);
+ txt(svg,G.W-14,G.L+13.5,fmt(G.W),3.2,null,'var(--mut)');
+ panel();list()}
+function panel(){const nm=document.getElementById('selname'),no=document.getElementById('selnote'),ct=document.getElementById('selctl'),tn=document.getElementById('tname'),up=document.getElementById('up');
+ for(const b of['rl15','r90','rr15'])document.getElementById(b).disabled=!sel;
+ const ao=document.getElementById('addout'),dO=document.getElementById('delout');ao.textContent=addOut?'Cancel outlet':'+ Outlet';ao.setAttribute('aria-pressed',addOut);dO.hidden=selOut===null;
+ if(addOut){nm.textContent='Adding an outlet';no.textContent='Tap any wall on the plan to place it.';ct.hidden=true;tn.textContent='Tap a wall to place the outlet';up.hidden=true;return}
+ if(selOut!==null&&S.outlets[selOut]){const o=S.outlets[selOut];nm.textContent='Outlet';no.textContent=o.g?'Spot guessed from the photos. Drag it along the wall to where it really is.':'Drag it along any wall to move it.';ct.hidden=true;tn.textContent='Outlet · drag along the wall';up.hidden=true;return}
+ if(!sel){nm.textContent='Nothing selected';no.textContent='Tap a piece of furniture on the plan.';ct.hidden=true;tn.textContent='Tap a piece to move or turn it';up.hidden=true;return}
+ const i=BY[sel],s=S.it[sel];nm.textContent=i.n;tn.textContent=i.n+' · '+Math.round(nrm(s.r))+'°';
+ no.textContent=(i.note?i.note+' ':'')+(i.e?'Size is a rough estimate.':'Size is a close estimate.');ct.hidden=false;
+ up.hidden=!i.th;up.textContent=s.u?'Lay flat':'Stand on end';
+ const W=document.getElementById('selw'),D=document.getElementById('seld');if(document.activeElement!==W)W.value=Math.round(s.w);if(document.activeElement!==D)D.value=Math.round(s.d)}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function list(){for(const b of document.querySelectorAll('#saved button[data-load]'))b.setAttribute('aria-pressed',S.pre==='saved:'+b.textContent);const gone=IT.filter(i=>S.it[i.id].out);document.getElementById('outlist').innerHTML=gone.length?'Out of the room: '+gone.map(i=>`${esc(i.n)} <button data-back="${i.id}">Put back</button>`).join(' '):'';const{out}=issues();const u=document.getElementById('issues');
+ u.innerHTML=out.length?out.map(o=>`<li class="${o.soft?'soft':''}">${esc(o.t)}</li>`).join(''):'<li style="color:var(--mut)">No overlaps, nothing in the door swing.</li>';
+ const a=openArea();document.getElementById('open').textContent=Math.round(a.open)+' sq ft';document.getElementById('openof').textContent='of about '+Math.round(a.tot)+' sq ft. Rugs count as open floor; the toshak counts as covered unless it is stood on end.';
+ for(const b of document.querySelectorAll('#presets button'))b.setAttribute('aria-pressed',b.dataset.k===S.pre);
+ for(const o of document.querySelectorAll('.opt'))o.classList.toggle('on',o.dataset.k===S.pre);
+ const R=S.room;for(const[k,v]of[['rw','W'],['rl','L'],['nw','NW'],['nd','ND']]){const e=document.getElementById(k);if(document.activeElement!==e)e.value=R[v]}}
+function pt(ev){const p=svg.createSVGPoint();p.x=ev.clientX;p.y=ev.clientY;return p.matrixTransform(svg.getScreenCTM().inverse())}
+function setRot(id,r){S.it[id].r=Math.round(nrm(r)*10)/10;S.pre='custom'}
+svg.addEventListener('pointerdown',ev=>{const p=pt(ev);
+ if(addOut){const w=onWall(p.x,p.y);if(w.d<=16){push();S.outlets.push({x:w.x,y:w.y});selOut=S.outlets.length-1;sel=null;addOut=false;save();draw()}else document.getElementById('tname').textContent='Tap closer to a wall';ev.preventDefault();return}
+ const og=ev.target.closest('g[data-o]');if(og){sel=null;selOut=+og.dataset.o;push();drag={mode:'out',i:selOut,moved:false};svg.setPointerCapture(ev.pointerId);ev.preventDefault();draw();return}
+ selOut=null;
+ if(ev.target.closest('g[data-h]')&&sel){push();drag={mode:'rot',id:sel,moved:false};svg.setPointerCapture(ev.pointerId);ev.preventDefault();return}
+ const g=ev.target.closest('g[data-id]');if(!g){sel=null;draw();return}
+ const id=g.dataset.id;sel=id;const s=S.it[id];push();drag={mode:'move',id,dx:p.x-s.x,dy:p.y-s.y,moved:false};svg.setPointerCapture(ev.pointerId);ev.preventDefault();draw()});
+svg.addEventListener('pointermove',ev=>{if(!drag)return;const p=pt(ev);
+ if(drag.mode==='out'){const w=onWall(p.x,p.y),o=S.outlets[drag.i];if(w.d<=40&&(w.x!==o.x||w.y!==o.y)){o.x=w.x;o.y=w.y;delete o.g;drag.moved=true;draw()}return}
+ const s=S.it[drag.id];
+ if(drag.mode==='rot'){let r=Math.atan2(p.x-s.x,-(p.y-s.y))*180/Math.PI;r=Math.round(r/5)*5;const m=Math.round(r/90)*90;if(Math.abs(r-m)<=5)r=m;if(nrm(r)!==nrm(s.r)){setRot(drag.id,r);drag.moved=true;draw()}return}
+ const nx=Math.round((p.x-drag.dx)*2)/2,ny=Math.round((p.y-drag.dy)*2)/2;if(nx!==s.x||ny!==s.y){s.x=nx;s.y=ny;drag.moved=true;S.pre='custom';draw()}});
+function end(){if(!drag)return;if(!drag.moved){hist.pop();if(drag.mode==='rot'){push();setRot(drag.id,S.it[drag.id].r+90);save()}}else save();drag=null;draw()}
+svg.addEventListener('pointerup',end);svg.addEventListener('pointercancel',end);
+function turn(by){if(!sel)return;push();setRot(sel,S.it[sel].r+by);save();draw()}
+document.getElementById('r90').onclick=()=>turn(90);
+document.getElementById('rl15').onclick=()=>turn(-15);
+document.getElementById('rr15').onclick=()=>turn(15);
+document.getElementById('outbtn').onclick=()=>{if(!sel)return;push();S.it[sel].out=true;S.pre='custom';sel=null;save();draw()};
+document.getElementById('outlist').addEventListener('click',e=>{const b=e.target.closest('button[data-back]');if(!b)return;push();const id=b.dataset.back;const[x,y,r]=CUR[id];Object.assign(S.it[id],{x,y,r,u:false,out:false});sel=id;S.pre='custom';save();draw()});
+document.getElementById('up').onclick=()=>{if(!sel)return;push();S.it[sel].u=!S.it[sel].u;S.pre='custom';save();draw()};
+document.getElementById('home').onclick=()=>{if(!sel)return;push();const[x,y,r]=CUR[sel];Object.assign(S.it[sel],{x,y,r,u:false,out:false});S.pre='custom';save();draw()};
+document.addEventListener('keydown',ev=>{if(ev.target.tagName==='INPUT')return;if(selOut!==null&&(ev.key==='Delete'||ev.key==='Backspace')){delOut();ev.preventDefault();return}if(ev.key==='Escape'&&addOut){addOut=false;draw();return}if(!sel)return;const s=S.it[sel];const st=ev.shiftKey?6:1;let h=true;
+ if(ev.key==='r'||ev.key==='R'){turn(ev.shiftKey?-15:90);ev.preventDefault();return}
+ if(ev.key==='ArrowLeft'){push();s.x-=st}else if(ev.key==='ArrowRight'){push();s.x+=st}else if(ev.key==='ArrowUp'){push();s.y-=st}else if(ev.key==='ArrowDown'){push();s.y+=st}else if(ev.key==='Escape'){sel=null}else h=false;
+ if(h){ev.preventDefault();if(ev.key.startsWith('Arrow'))S.pre='custom';save();draw()}});
+for(const[k,f]of[['selw','w'],['seld','d']])document.getElementById(k).addEventListener('change',e=>{const v=+e.target.value;if(!sel||!(v>=2&&v<=150))return;push();S.it[sel][f]=v;save();draw()});
+for(const[k,f]of[['rw','W'],['rl','L'],['nw','NW'],['nd','ND']])document.getElementById(k).addEventListener('change',e=>{const v=+e.target.value;if(!(v>=40&&v<=300))return;push();S.room[f]=v;save();draw()});
+document.getElementById('undo').onclick=()=>{const h=hist.pop();if(h){S=JSON.parse(h);save();draw()}};
+document.getElementById('reset').onclick=()=>{push();const o=S.outlets;S=fresh('cur');S.outlets=o;sel=null;selOut=null;save();draw()};
+function delOut(){if(selOut===null)return;push();S.outlets.splice(selOut,1);selOut=null;save();draw()}
+document.getElementById('delout').onclick=delOut;
+document.getElementById('addout').onclick=()=>{addOut=!addOut;sel=null;selOut=null;draw()};
+function loadPre(k){push();setPos(S,k);S.pre=k;sel=null;save();draw()}
+document.getElementById('copy').onclick=()=>{const R=S.room;const lines=[`Room: main ${R.W}x${R.L} in, nook ${R.NW}x${R.ND} in. Origin is the NW corner of the main room; x runs east, y runs south (nook is negative y). Positions are centers; rotation is clockwise, 0 means the front faces south.`];
+ for(const i of IT){const s=S.it[i.id];lines.push(s.out?`${i.n}: out of the room`:`${i.n}: ${s.w}x${s.d} in at (${s.x}, ${s.y}), rotated ${s.r}°${s.u?', stood on end':''}`)}
+ lines.push(S.outlets.length?'Outlets (on the walls): '+S.outlets.map(o=>`(${o.x}, ${o.y})${o.g?' guessed':''}`).join(', '):'Outlets: none marked');
+ const t=lines.join('\n');const note=document.getElementById('copynote');
+ navigator.clipboard.writeText(t).then(()=>{note.textContent='Copied. Paste it to Claude to talk through this layout.'}).catch(()=>{note.textContent='Copy was blocked here. Select and copy the text below.';const pre=document.createElement('pre');pre.style.cssText='white-space:pre-wrap;font-size:13px;max-height:200px;overflow:auto';pre.textContent=t;note.after(pre)})};
+document.getElementById('presets').innerHTML=PRE.map(p=>`<button data-k="${p.k}">${esc(p.n)}</button>`).join('');
+for(const b of document.querySelectorAll('#presets button'))b.onclick=()=>loadPre(b.dataset.k);
+document.getElementById('optlist').innerHTML=PRE.filter(p=>p.t).map(p=>`<div class="opt" data-k="${p.k}"><h3>${esc(p.n)}</h3><p>${esc(p.t)}</p><p><b>Gets you:</b> ${esc(p.g)}</p><p><b>Costs:</b> ${esc(p.c)}</p><p style="margin-top:12px"><button data-k="${p.k}" class="show">Show on plan</button></p></div>`).join('');
+for(const b of document.querySelectorAll('.show'))b.onclick=()=>{loadPre(b.dataset.k);svg.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})};
+document.getElementById('sizes').innerHTML=IT.filter(i=>!i.rug).map(i=>`<tr><td>${esc(i.n)}</td><td>${i.w} × ${i.d} in</td><td>${i.e?'<span class="est">Rough</span>':'Close'}</td></tr>`).join('')+
+ `<tr><td>Main room</td><td>${ROOM0.W} × ${ROOM0.L} in (10 ft 8 in × 11 ft 6 in)</td><td><span class="est">Rough</span></td></tr><tr><td>Bed nook</td><td>${ROOM0.NW} × ${ROOM0.ND} in (6 ft 2 in × 11 ft 4 in)</td><td><span class="est">Rough</span></td></tr>`;
+
+const SKEY='roomplan-saved';let pend=null;
+function savedList(){try{const a=JSON.parse(localStorage.getItem(SKEY));return Array.isArray(a)?a.filter(x=>x&&x.v===VER&&x.it):[]}catch(e){return[]}}
+function savedPut(a){try{localStorage.setItem(SKEY,JSON.stringify(a));return true}catch(e){return false}}
+function showSaved(msg){const a=savedList();const box=document.getElementById('saved');let h='';
+ if(pend&&pend.t==='del'){h=`<span class="small" style="margin:0">Delete "${esc(pend.name)}"?</span> <button data-act="yesdel">Delete it</button><button data-act="cancel">Keep it</button>`}
+ else if(pend&&pend.t==='rep'){h=`<span class="small" style="margin:0">You already have a layout called "${esc(pend.name)}".</span> <button data-act="yesrep">Replace it</button><button data-act="cancel">Cancel</button>`}
+ else h=(a.length?'<span class="small" style="margin:0">Your layouts:</span> ':'')+a.map((x,i)=>`<button data-load="${i}" aria-pressed="${S.pre==='saved:'+x.name}">${esc(x.name)}</button><button data-del="${i}" aria-label="Delete ${esc(x.name)}" title="Delete">×</button>`).join(' ')+(msg?` <span class="small" style="margin:0">${esc(msg)}</span>`:'');
+ box.innerHTML=h}
+function snap(name){return{v:VER,name,room:{...S.room},it:JSON.parse(JSON.stringify(S.it)),outlets:JSON.parse(JSON.stringify(S.outlets))}}
+function doSave(name,replace){const a=savedList();const i=a.findIndex(x=>x.name===name);if(i>=0)a[i]=snap(name);else a.push(snap(name));const ok=savedPut(a);S.pre='saved:'+name;save();pend=null;document.getElementById('savename').value='';showSaved(ok?`Saved "${name}".`:'This browser blocked saving.');list()}
+document.getElementById('savebtn').onclick=()=>{let name=document.getElementById('savename').value.trim();const a=savedList();
+ if(!name){let n=a.length+1;while(a.some(x=>x.name==='Layout '+n))n++;name='Layout '+n}
+ if(a.some(x=>x.name===name)){pend={t:'rep',name};showSaved();return}
+ doSave(name)};
+document.getElementById('saved').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const a=savedList();const act=b.dataset.act;
+ if(act==='cancel'){pend=null;showSaved();return}
+ if(act==='yesrep'){doSave(pend.name);return}
+ if(act==='yesdel'){const i=a.findIndex(x=>x.name===pend.name);const nm=pend.name;pend=null;if(i>=0){a.splice(i,1);savedPut(a)}showSaved(`Deleted "${nm}".`);return}
+ if(b.dataset.load!==undefined){const x=a[+b.dataset.load];if(!x)return;push();S.room={...x.room};for(const k in x.it)if(S.it[k])S.it[k]={...x.it[k]};if(Array.isArray(x.outlets))S.outlets=JSON.parse(JSON.stringify(x.outlets));S.pre='saved:'+x.name;sel=null;selOut=null;save();draw();showSaved()}
+ else if(b.dataset.del!==undefined){const x=a[+b.dataset.del];if(!x)return;pend={t:'del',name:x.name};showSaved()}});
+draw();showSaved();
+}
+</script>
+</body>
+</html>
